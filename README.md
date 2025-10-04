@@ -1,0 +1,1 @@
+# player-of-star2
