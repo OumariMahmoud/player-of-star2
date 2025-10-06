@@ -1,0 +1,11 @@
+import express from "express";
+const Router = express.Router();
+import {LongIn,getStrength,GetFrends,GetFrendData,GetInvit,DeleteInvit,AddInvit} from "../controllers/User.controller.js";
+Router.post("/LongIn", LongIn);
+Router.get("/strength/:IDUser", getStrength);
+Router.get("/GetFrends/:id", GetFrends);
+Router.post("/GetFrendData", GetFrendData);
+Router.get("/GetInvit/:IDUser", GetInvit);
+Router.delete("/Invit/:IDUser/:IDInvit", DeleteInvit);
+Router.post("/AddFrend", AddInvit);
+export default Router;
